@@ -59,7 +59,7 @@ LIMIT 10;
 
 ### Query Output
 
-![Top-Paying Data Analyst Jobs](project_sql/images/analysis_1_output.png)
+![Top-Paying Data Analyst Jobs](images/analysis_1_output.png)
 
 ---
 
@@ -111,7 +111,7 @@ ORDER BY
 
 ### Query Output
 
-![Skills Required for Top-Paying Data Analyst Jobs](project_sql/images/analysis_2_output.png)
+![Skills Required for Top-Paying Data Analyst Jobs](images/analysis_2_output.png)
 
 
 ---
@@ -152,7 +152,7 @@ LIMIT 5;
 
 ### Query Output
 
-![Most In-Demand Data Analyst Skills](project_sql/images/analysis_3_output.png)
+![Most In-Demand Data Analyst Skills](images/analysis_3_output.png)
 
 
 ---
@@ -196,7 +196,7 @@ LIMIT 25;
 
 ### Query Output
 
-![Highest-Paying Data Analyst Skills](project_sql/images/analysis_4_output.png)
+![Highest-Paying Data Analyst Skills](images/analysis_4_output.png)
 
 ---
 
@@ -244,4 +244,4 @@ LIMIT 25;
 
 ### Query Output
 
-![Optimal Skills for Remote Data Analyst Jobs](project_sql/images/analysis_5_output.png)
+![Optimal Skills for Remote Data Analyst Jobs](images/analysis_5_output.png)
