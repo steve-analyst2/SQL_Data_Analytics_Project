@@ -1,21 +1,19 @@
-# SQL Data Analytics Project: Job Market Analysis
+# SQL Data Analytics Project
 
-## Introduction
-This project explores the job market using SQL and PostgreSQL. It focuses on identifying high-paying data-related jobs, understanding the most demanded skills, and examining which skills are associated with higher salaries.
+## Project Overview
 
-The project was completed as part of my SQL learning journey, following the SQL course by Luke Barousse.
+This project explores the data analyst job market using SQL and PostgreSQL. It focuses on identifying high-paying Data Analyst roles, understanding the most in-demand technical skills, and examining the relationship between skills and salary levels.
+Using job posting data, the analysis provides insights into current market demand and the technical skills that can help aspiring Data Analysts make informed career development decisions.
 
-## Background
-The purpose of this project is to apply SQL techniques to real-world job market data and generate insights that can support career and skill-development decisions.
+## Project Objectives
 
-### Questions Explored
-The analysis focuses on five key questions:
+The main objectives of this analysis are to:
 
-1. What are the highest-paying data-related jobs?
-2. What skills are required for the highest-paying jobs?
-3. Which skills are most in demand in the data job market?
-4. Which skills are associated with the highest salaries?
-5. What are the most optimal skills to learn based on demand and salary?
+- Identify the highest-paying Data Analyst job opportunities.
+- Explore the skills associated with top-paying Data Analyst positions.
+- Identify the most demanded technical skills in remote Data Analyst roles.
+- Examine which skills are associated with higher average salaries.
+- Identify skills that offer a combination of strong market demand and salary potential.
 
 ## Tools and Technologies
 - **SQL:** Data querying and analysis.
@@ -23,7 +21,33 @@ The analysis focuses on five key questions:
 - **Visual Studio Code:** SQL development and project management.
 - **GitHub:** Version control and project documentation.
 
-## Project Structure
+## Project Analysis and SQL Scripts
+
+The project consists of five SQL analyses, each addressing a specific question about the Data Analyst job market.
+
+| No. | Analysis | SQL Script |
+|---|---|---|
+| 1 | Top-Paying Data Analyst Jobs | [View SQL Script](project_sql/1_top_paying_jobs.sql) |
+| 2 | Skills in Top-Paying Jobs | [View SQL Script](project_sql/2_top_paying_job_skills.sql) |
+| 3 | Most Demanded Skills | [View SQL Script](project_sql/3_top_demanded_skills.sql) |
+| 4 | Highest-Paying Skills | [View SQL Script](project_sql/4_top_paying_skills.sql) |
+| 5 | Optimal Skills for Data Analysts | [View SQL Script](project_sql/5_optimal_skills.sql) |
+
+For detailed explanations of the analysis, methodology, and findings, visit the [Detailed Project Documentation](project_sql/README.md).
+
+## SQL Skills Demonstrated
+
+Through this project, I applied the following SQL concepts and techniques:
+
+- **SELECT:** Retrieving relevant data from database tables.
+- **WHERE:** Filtering records based on specific conditions.
+- **ORDER BY and LIMIT:** Sorting and selecting relevant results.
+- **JOINs:** Combining data from multiple related tables.
+- **Aggregate Functions:** Using COUNT, AVG, and other functions to summarize data.
+- **GROUP BY and HAVING:** Grouping records and filtering aggregated results.
+- **Common Table Expressions (CTEs):** Organizing complex queries into reusable components.
+
+## Repository Structure
 
 ```text
 SQL_Data_Analytics_Project/
@@ -31,6 +55,7 @@ SQL_Data_Analytics_Project/
 ├── README.md
 │
 └── project_sql/
+    ├── README.md
     ├── 1_top_paying_jobs.sql
     ├── 2_top_paying_job_skills.sql
     ├── 3_top_demanded_skills.sql
@@ -38,31 +63,12 @@ SQL_Data_Analytics_Project/
     └── 5_optimal_skills.sql
 ```
 
-## Analysis Overview
+- **README.md:** Main project overview and navigation.
+- **project_sql/README.md:** Detailed analysis documentation and findings.
+- **SQL scripts:** Queries used to conduct the five analyses.
 
-| SQL Script | Analysis |
-|---|---|
-| 1_top_paying_jobs.sql | Identifying the highest-paying data jobs |
-| 2_top_paying_job_skills.sql | Identifying skills associated with high-paying jobs |
-| 3_top_demanded_skills.sql | Finding the most demanded skills |
-| 4_top_paying_skills.sql | Identifying skills associated with higher salaries |
-| 5_optimal_skills.sql | Evaluating skills based on demand and salary |
+## Acknowledgement
 
-## Skills Demonstrated
-- Data extraction using SELECT statements.
-- Filtering and sorting data.
-- Joining relational tables.
-- Aggregating data using GROUP BY and aggregate functions.
-- Using Common Table Expressions (CTEs).
-- Applying subqueries and window functions.
-- Analyzing salary and job market trends.
+This project was completed as part of my SQL learning journey, applying practical SQL concepts to real-world job market analysis. It was inspired by the SQL learning course by Luke Barousse.
 
-## Key Findings
-This section will present the major findings from the five SQL analyses, including high-paying job titles, in-demand technical skills, and skills associated with higher salaries.
-
-## Learning Outcomes
-Through this project, I strengthened my ability to use SQL for data analysis, work with relational databases, investigate business questions, and communicate insights from structured datasets.
-
-## Acknowledgements
-This project was inspired by the SQL learning course by Luke Barousse.
-
+**Author:** [Steve Ochieng](https://github.com/steve-analyst2)
